@@ -6,8 +6,9 @@ One board plays a **satellite in orbit (SAT-1)** that sends messages down to Ear
 The other board is the **ground station** that receives them, shows the signal strength (RSSI), and counts lost packets.  
 You can type messages to the satellite from a **Mission Control web page** on your phone or PC.
 
-![Breadboard build](images/breadboard.jpg)
-
+![Breadboard build](ESP32-LORA-E220-900T30D-10km-Sender.png)
+![Breadboard build](ESP32-LORA-E220-900T30D-10km-Receiver.png)
+![Breadboard build](ESP32-LORA-E220-900T30D-10km-Web.png)
 ---
 
 ## ✨ Features
